@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /storage/
+Disallow: /admin/
+
+User-agent: Yandex
+Disallow: /storage/
+Disallow: /admin/
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&gclid
+
+Sitemap: https://subsidii.ru/sitemap.xml
